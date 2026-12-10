@@ -5,7 +5,7 @@ Security engineer moving from the SOC into DevSecOps. Ten years of detection eng
 **Projects**
 
 - **[Secure e-Voting System](https://github.com/hadsahar/Secured-e-voting-system)**: B.Sc. final project, first place in a national software competition. Voter authentication, per-voter verification codes and two-server SMPC vote counting. I co-designed the protocol and wrote the cryptography.
-- **Automated Code Scanner & AI Security Reviewer**: Bar-Ilan DevSecOps capstone, team of three. I built the GitHub integration layer: HMAC-verified webhooks, Celery/Redis workers and an isolated, short-lived clone handler for untrusted code. Semgrep, Gitleaks and Trivy, deployed on Docker and Kubernetes.
+- **[AI Scan Repos](https://github.com/hadsahar/ai-scan-repos)**: Bar-Ilan DevSecOps capstone, team of three. Semgrep, Gitleaks and Trivy first, then an LLM to explain and prioritise, with every scan in its own Kubernetes Job and a full GitOps pipeline. My part was the security and operations side: the scanner tier and its CI gate, OAuth and access rules in the gateway, the move to Kubernetes with least-privilege RBAC, and the first HMAC-verified webhook layer.
 
 **Tools I work with**
 
